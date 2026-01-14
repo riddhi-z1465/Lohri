@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Lohri Celebration</title>
+    <meta name="description"
+        content="Celebrate Lohri with this beautiful animated greeting featuring bonfire, dancers, and kites">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+
+<body>
+    <div class="scene-container">
+        <!-- Night Sky Background -->
+        <div class="sky"></div>
+        <div class="stars"></div>
+        <div class="moon"></div>
+        <div class="fog-layer"></div>
+
+        <!-- Kites Container -->
+        <div class="kites-container" id="kites-container"></div>
+
+        <!-- Ground -->
+        <div class="ground"></div>
+
+        <!-- Center Bonfire -->
+        <div class="bonfire-container">
+            <div class="fire-glow"></div>
+
+            <!-- Wood Logs -->
+            <div class="logs">
+                <div class="log log-1"></div>
+                <div class="log log-2"></div>
+                <div class="log log-3"></div>
+            </div>
+
+            <!-- Flames (CSS Only) -->
+            <div class="flames" id="flames"></div>
+
+            <!-- Sparks/Embers -->
+            <div class="sparks" id="sparks"></div>
+        </div>
+
+        <!-- Left Dancer (Male - Bhangra with Dhol) -->
+        <div class="dancer dancer-left" id="dancer-left">
+            <div class="dancer-shadow"></div>
+            <div class="dancer-body">
+                <!-- Head -->
+                <div class="head">
+                    <div class="turban"></div>
+                    <div class="face">
+                        <div class="eyebrow eyebrow-left"></div>
+                        <div class="eyebrow eyebrow-right"></div>
+                        <div class="eye eye-left"></div>
+                        <div class="eye eye-right"></div>
+                        <div class="mouth"></div>
+                    </div>
+                </div>
+                <!-- Torso -->
+                <div class="torso kurta">
+                    <div class="dhol-strap"></div>
+                </div>
+                <!-- Dhol Instrument -->
+                <div class="dhol-container">
+                    <div class="dhol">
+                        <div class="dhol-side left"></div>
+                        <div class="dhol-center"></div>
+                        <div class="dhol-side right"></div>
+                    </div>
+                </div>
+                <!-- Arms -->
+                <div class="arm arm-left">
+                    <div class="upper-arm"></div>
+                    <div class="lower-arm"></div>
+                    <div class="hand"></div>
+                </div>
+                <div class="arm arm-right">
+                    <div class="upper-arm"></div>
+                    <div class="lower-arm"></div>
+                    <div class="hand"></div>
+                </div>
+                <!-- Legs -->
+                <div class="leg leg-left">
+                    <div class="thigh"></div>
+                    <div class="calf"></div>
+                    <div class="foot"></div>
+                </div>
+                <div class="leg leg-right">
+                    <div class="thigh"></div>
+                    <div class="calf"></div>
+                    <div class="foot"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Dancer (Female - Giddha with Phulkari) -->
+        <div class="dancer dancer-right" id="dancer-right">
+            <div class="dancer-shadow"></div>
+            <div class="dancer-body">
+                <!-- Head -->
+                <div class="head">
+                    <div class="hair"></div>
+                    <div class="face">
+                        <div class="eyebrow eyebrow-left"></div>
+                        <div class="eyebrow eyebrow-right"></div>
+                        <div class="eye eye-left"></div>
+                        <div class="eye eye-right"></div>
+                        <div class="bindi"></div>
+                        <div class="mouth"></div>
+                    </div>
+                    <div class="dupatta-head"></div>
+                </div>
+                <!-- Torso -->
+                <div class="torso kameez">
+                    <div class="dupatta"></div>
+                </div>
+                <!-- Arms -->
+                <div class="arm arm-left">
+                    <div class="upper-arm"></div>
+                    <div class="lower-arm"></div>
+                    <div class="hand">
+                        <div class="bangles"></div>
+                    </div>
+                </div>
+                <div class="arm arm-right">
+                    <div class="upper-arm"></div>
+                    <div class="lower-arm"></div>
+                    <div class="hand">
+                        <div class="bangles"></div>
+                    </div>
+                </div>
+                <!-- Legs -->
+                <div class="leg leg-left">
+                    <div class="thigh"></div>
+                    <div class="calf salwar"></div>
+                    <div class="foot"></div>
+                </div>
+                <div class="leg leg-right">
+                    <div class="thigh"></div>
+                    <div class="calf salwar"></div>
+                    <div class="foot"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Greeting Text -->
+        <div class="greeting-container">
+            <h1 class="main-text" id="main-text">Happy Lohri</h1>
+            <p class="sub-text" id="sub-text">May the bonfire burn away all sadness and bring warmth, joy, and love</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
